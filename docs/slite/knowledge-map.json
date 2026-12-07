@@ -1,0 +1,45 @@
+{
+  "note": "Which Slite page documents which code. A path ending in / covers everything under it. 'channel' is where the project's pages live (new pages are created there by hand). /setup-slite-docs fills this in; keep it updated when code moves or new areas appear.",
+  "channel": {
+    "id": "XneN2GyBR9l4Ns",
+    "title": "Airbridge documentation"
+  },
+  "pages": [
+    {
+      "id": "nBcw7tavxwaD56",
+      "title": "AirBridge overview",
+      "about": "What AirBridge is, its main features, and how the pieces fit together.",
+      "paths": ["README.md", "Cargo.toml", "src/main.rs"]
+    },
+    {
+      "id": "d-xfT34E5q1_J-",
+      "title": "Discovery and AirDrop lifecycle",
+      "about": "How the Mac and phone find each other (AWDL Bonjour, mDNS, BLE, QR pairing, remembered names) and how AirBridge sleeps and wakes with AirDrop.",
+      "paths": ["src/lifecycle.rs", "src/bonjour.rs", "src/discovery.rs", "src/ble.rs", "src/qr.rs", "src/names.rs"]
+    },
+    {
+      "id": "cfi8Z35y72D1ng",
+      "title": "File transfer: AirDrop↔ Quick Share",
+      "about": "The AirDrop receiver, upload decoding, TLS identity, the hand-off to Quick Share, and throughput tuning.",
+      "paths": ["src/airdrop.rs", "src/archive.rs", "src/tls.rs"]
+    },
+    {
+      "id": "cIH0TsMHa1qfxM",
+      "title": "Networking and hotspot mode",
+      "about": "Same Wi-Fi, phone hotspot and cross-network modes, and the networking feasibility decisions.",
+      "paths": ["src/hotspot.rs", "scripts/hotspot-session.sh"]
+    },
+    {
+      "id": "tZ09WAVW9LRE8g",
+      "title": "Install, build and release",
+      "about": "One-line install and uninstall, Homebrew, building from source, release CI and the update check.",
+      "paths": ["install.sh", "uninstall.sh", "scripts/build.sh", "scripts/make-icon.swift", "Formula/", "packaging/", "src/update.rs", ".github/workflows/release.yml"]
+    },
+    {
+      "id": "83kWQKZHngAtS0",
+      "title": "Testing, troubleshooting and security",
+      "about": "Tests, live diagnostics, test files, checksums, common problems and the security model.",
+      "paths": ["scripts/generate-test-files.sh", "scripts/verify-checksums.sh", ".github/workflows/ci.yml"]
+    }
+  ]
+}

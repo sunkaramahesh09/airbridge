@@ -22,3 +22,5 @@ benchmarks/tmp/
 test-files/
 # Release artifacts
 dist/
+# Secrets (Slite API key)
+.env
